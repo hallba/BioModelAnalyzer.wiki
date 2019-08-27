@@ -1,8 +1,8 @@
 Three topics came up this week;
 
-These update notes
-Enabling a “classic” colour scheme as a stopgap for existing users migrating
-Ongoing development results.
+-These update notes
+-Enabling a “classic” colour scheme as a stopgap for existing users migrating
+-Ongoing development results.
 
 Update notes
 Development meetings run weekly and are the main way that issues are raised and decisions are effectively made on the direction of the project. However, it is not always possible to attend the meetings, and the meetings are closed to external users so there’s no way to see into our process from outside. To ensure that everyone can be involved and aware Nir and Ben propose a weekly update summarising main development topics. These will be agreed after sending and uploaded to the GitHub wiki page for a permanent record, and broader accessibility. 
