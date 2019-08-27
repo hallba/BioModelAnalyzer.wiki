@@ -1,5 +1,0 @@
-Welcome to the BioModelAnalyzer wiki!
-
-# BMA Development Bulletins
-
-[BMA Bulletin 27-08-19]
