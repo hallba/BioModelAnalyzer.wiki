@@ -4,4 +4,10 @@ Welcome to the BioModelAnalyzer wiki!
 
 Reports from weekly development meetings.
 
+Named individuals/roles
+* Ben/Nir/Jasmin- management, science
+* Nikita- front end development
+* Nicole- designer
+
 [27-08-19](https://github.com/hallba/BioModelAnalyzer/wiki/BMA-Bulletin-27-08-19)
+[03-09-19](https://github.com/hallba/BioModelAnalyzer/wiki/BMA-Bulletin-03-09-19)
