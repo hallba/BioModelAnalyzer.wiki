@@ -1,6 +1,7 @@
 Two topics came up this week;
  
 User feedback on new design, and ongoing plans
+
 Build process progress
  
 # General notes
