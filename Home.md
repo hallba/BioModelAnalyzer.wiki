@@ -2,16 +2,18 @@ Welcome to the BioModelAnalyzer wiki!
 
 # BMA Development Bulletins
 
-Reports from weekly development meetings.
+Reports from weekly development meetings. Normally meetings take place over Skype every Tuesday, 11am UK time. Ben (@hallba) aims to write up key decisions from each meeting, post them to the team, and post them here each week. Apologies for missing weeks, that either reflect either no major events occurred or if the meeting was cancelled. 
 
 Named individuals/roles
-* Ben/Nir/Jasmin- management, science
-* Nikita- front end development
+* Ben (@hallba) /Nir/Jasmin- management, science
+* Nikita (@NikitaSkoblov)- front end development
 * Nicole- designer
 
 [21-01-20](https://github.com/hallba/BioModelAnalyzer/wiki/BMA-Bulletin-21-01-20)
 
 [14-01-20](https://github.com/hallba/BioModelAnalyzer/wiki/BMA-Bulletin-14-01-20)
+
+[05-11-19](https://github.com/hallba/BioModelAnalyzer/wiki/BMA-Bulletin-05-11-19)
 
 [15-10-19](https://github.com/hallba/BioModelAnalyzer/wiki/BMA-Bulletin-15-10-19)
 
