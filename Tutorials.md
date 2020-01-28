@@ -70,9 +70,9 @@ Nitrite and nitrate sensing in E. coli is achieved through receptors and two dow
 
 Based on some of the early work (http://www.ncbi.nlm.nih.gov/pubmed/8501030), I aimed to build a model showing how the protein signals combine to control the expression of a single operon, aeg-46.5. The table above is taken from the paper, and translated into a formal specification as below
 
-|Genotype  | NarL+NarP+| NarL NarP+ | NarL+NarP |NarL| NarP| 	 
-|----------|-----------|------------|-----------|----|-----|
-|---|------|	     None|    NO3|    NO2| 	None| 	NO3| 	NO2| 	None| 	NO3| 	NO2| 	None| 	NO3| 	NO2| 
+|Genotype | | NarL+NarP+| | | NarL NarP+ | | | NarL+NarP | | | NarL NarP | | |	 
+|-------|---|-------|---|---|--------|---|---|-------|---|---|-------|---|---|
+| | |	     None|    NO3|    NO2| 	None| 	NO3| 	NO2| 	None| 	NO3| 	NO2| 	None| 	NO3| 	NO2| 
 |NarX+|NarQ+| 	0| 	1| 	2| 	2| 	4| 	4| 	0| 	0| 	0| 	0| 	0| 	0| 
 |NarX| NarQ+| 	0| 	1| 	0| 	2| 	4| 	4| 	0| 	0| 	0| 	0| 	0| 	0| 
 |NarX+| NarQ| 	0| 	0| 	0| 	2| 	4| 	3| 	0| 	0| 	0| 	0| 	0| 	0| 
@@ -122,19 +122,20 @@ Basal activity + Nitrite + Weaker response to Nitrate
 The next step was to consider the wild type. Given the model describes the activity of the system without the activity of NarL, the contribution of NarL to aeg activity can be considered a specification in isolation and a target function proposed which can generate that specification. This is a complex formula and should be considered carefully in terms of how it can be interpreted- this is how I broke it down. n means that the value can be anything
 
 `
- 	X	Q 	P 	L 	min(1,var(NarX)) + min(1,var(NarQ)) 	max((var(NarX)-var(NarQ)),(var(NarQ)-var(NarX))) 	-min(1,var(NarX))*min(1,var(NarQ))*min(1,max(0,(var(NarQ)-var(NarX)))) 	Total 
-None 	1 	1 	2 	2 	2 	0 	0 	2 
-NO3 	3 	2 	4 	3 	2 	1 	0 	3 
-NO2 	2 	3 	4 	2 	2 	1 	1 	2 
-KO+None 	0 	1 	2 	2 	1 	1 	0 	2 
-KO+None 	1 	0 	2 	2 	1 	1 	0 	2 
-KO+None 	0 	0 	0 	n 	0 	0 	0 	0 
-KO+NO3 	0 	2 	4 	3 	1 	2 	0 	3 
-KO+NO3 	3 	0 	4 	4 	1 	3 	0 	4 
-KO+NO3 	0 	0 	0 	n 	0 	0 	0 	0 
-KO+NO2 	0 	3 	4 	4 	1 	3 	0 	4 
-KO+NO2 	2 	0 	3 	3 	1 	2 	0 	3 
-KO+NO2 	0 	0 	0 	n 	0 	0 	0 	0 
+| 	X|	Q| 	P| 	L| 	min(1,var(NarX)) + min(1,var(NarQ))| 	max((var(NarX)-var(NarQ)),(var(NarQ)-var(NarX)))| 	-min(1,var(NarX))*min(1,var(NarQ))*min(1,max(0,(var(NarQ)-var(NarX))))| 	Total |
+|--------|-------|-------|-------|-----------------------------------------|---------------------------------------------------------|--------------------------------------------------------------------------|---------------|
+|None   	|1 	|1 	|2 	|2 	|2 	|0 	|0 	|2| 
+|NO3    	|3 	|2 	|4 	|3 	|2 	|1 	|0 	|3| 
+|NO2    	|2 	|3 	|4 	|2 	|2 	|1 	|1 	|2| 
+|KO+None 	|0 	|1 	|2 	|2 	|1 	|1 	|0 	|2| 
+|KO+None 	|1 	|0 	|2 	|2 	|1 	|1 	|0 	|2| 
+|KO+None 	|0 	|0 	|0 	|n 	|0 	|0 	|0 	|0| 
+|KO+NO3 	|0 	|2 	|4 	|3 	|1 	|2 	|0 	|3| 
+|KO+NO3 	|3 	|0 	|4 	|4 	|1 	|3 	|0 	|4| 
+|KO+NO3 	|0 	|0 	|0 	|n 	|0 	|0 	|0 	|0| 
+|KO+NO2 	|0 	|3 	|4 	|4 	|1 	|3 	|0 	|4| 
+|KO+NO2 	|2 	|0 	|3 	|3 	|1 	|2 	|0 	|3| 
+|KO+NO2 	|0 	|0 	|0 	|n 	|0 	|0 	|0 	|0| 
 `
 
 This function is ultimately therefore
