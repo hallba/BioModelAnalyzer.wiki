@@ -122,8 +122,8 @@ Basal activity + Nitrite + Weaker response to Nitrate
 The next step was to consider the wild type. Given the model describes the activity of the system without the activity of NarL, the contribution of NarL to aeg activity can be considered a specification in isolation and a target function proposed which can generate that specification. This is a complex formula and should be considered carefully in terms of how it can be interpreted- this is how I broke it down. n means that the value can be anything
 
 `
-| 	X|	Q| 	P| 	L| 	min(1,var(NarX)) + min(1,var(NarQ))| 	max((var(NarX)-var(NarQ)),(var(NarQ)-var(NarX)))| 	-min(1,var(NarX))*min(1,var(NarQ))*min(1,max(0,(var(NarQ)-var(NarX))))| 	Total |
-|--------|-------|-------|-------|-----------------------------------------|---------------------------------------------------------|--------------------------------------------------------------------------|---------------|
+|   | 	X|	Q| 	P| 	L| 	min(1,var(NarX)) + min(1,var(NarQ))| 	max((var(NarX)-var(NarQ)),(var(NarQ)-var(NarX)))| 	-min(1,var(NarX))*min(1,var(NarQ))*min(1,max(0,(var(NarQ)-var(NarX))))| 	Total |
+|---|--------|-------|-------|-------|-----------------------------------------|---------------------------------------------------------|--------------------------------------------------------------------------|---------------|
 |None   	|1 	|1 	|2 	|2 	|2 	|0 	|0 	|2| 
 |NO3    	|3 	|2 	|4 	|3 	|2 	|1 	|0 	|3| 
 |NO2    	|2 	|3 	|4 	|2 	|2 	|1 	|1 	|2| 
