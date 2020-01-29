@@ -81,6 +81,8 @@ Based on some of the early work (http://www.ncbi.nlm.nih.gov/pubmed/8501030), I 
 
 The protein interaction network was taken from more recent work (http://www.ncbi.nlm.nih.gov/pubmed/25873583), giving a model which looks like the below.
 
+
+
 In building the model a few arbitrary decisions were made initially- all proteins had a granularity of 5 (i.e. a range of 0-4) and didn't interact with themselves. 
 
 Several things can be noted from looking at the specification and the paper.
@@ -123,7 +125,7 @@ The next step was to consider the wild type. Given the model describes the activ
 
 `
 |   | 	X|	Q| 	P| 	L| 	min(1,var(NarX)) + min(1,var(NarQ))| 	max((var(NarX)-var(NarQ)),(var(NarQ)-var(NarX)))| 	-min(1,var(NarX))*min(1,var(NarQ))*min(1,max(0,(var(NarQ)-var(NarX))))| 	Total |
-|---|--------|-------|-------|-------|-----------------------------------------|---------------------------------------------------------|--------------------------------------------------------------------------|---------------|
+|---|----|-------|-------|-------|-----------------------------------------|---------------------------------------------------------|--------------------------------------------------------------------------|---------------|
 |None   	|1 	|1 	|2 	|2 	|2 	|0 	|0 	|2| 
 |NO3    	|3 	|2 	|4 	|3 	|2 	|1 	|0 	|3| 
 |NO2    	|2 	|3 	|4 	|2 	|2 	|1 	|1 	|2| 
