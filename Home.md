@@ -15,6 +15,8 @@ Named individuals/roles
 * Nikita (@NikitaSkoblov)- front end development
 * Nicole- designer
 
+[11-02-20](https://github.com/hallba/BioModelAnalyzer/wiki/BMA-Bulletin-11-02-20)
+
 [04-02-20](https://github.com/hallba/BioModelAnalyzer/wiki/BMA-Bulletin-04-02-20)
 
 [28-01-20](https://github.com/hallba/BioModelAnalyzer/wiki/BMA-Bulletin-28-01-20)
