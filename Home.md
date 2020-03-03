@@ -17,6 +17,8 @@ Named individuals/roles
 
 [25-02-20](https://github.com/hallba/BioModelAnalyzer/wiki/BMA-Bulletin-25-02-20)
 
+[18-02-20](https://github.com/hallba/BioModelAnalyzer/wiki/BMA-Bulletin-18-02-20)
+
 [11-02-20](https://github.com/hallba/BioModelAnalyzer/wiki/BMA-Bulletin-11-02-20)
 
 [04-02-20](https://github.com/hallba/BioModelAnalyzer/wiki/BMA-Bulletin-04-02-20)
