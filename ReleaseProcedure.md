@@ -1,5 +1,12 @@
 # Releasing BMA to the Azure Website from UCL
 
+<Prior>
+<summary>Click me</summary>
+* Agree staging release and production release dates, with a week between them to allow for acceptance testing.
+* Update the [Release Notes](https://github.com/hallba/BioModelAnalyzer/blob/master/src/bma.client/ReleaseNotes.html)
+
+</Prior>
+
 ## Prior to release:
 * Agree staging release and production release dates, with a week between them to allow for acceptance testing.
 * Update the [Release Notes](https://github.com/hallba/BioModelAnalyzer/blob/master/src/bma.client/ReleaseNotes.html)
@@ -89,7 +96,6 @@
 
 **Assuming all is well in acceptance testing, this same build will simply be pushed to production in 1 week with no further changes.**
 
-<summary>Click me</summary>
 ## Acceptance testing #1: Staging
 * The staging version can be found here: [BMA Staging](https://bmainterfacetest.azurewebsites.net/)
 * Users emailed to inform about the release, with a request to feedback any problems within 1 week.
