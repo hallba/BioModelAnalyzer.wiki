@@ -121,7 +121,7 @@
 
 ***
 
-**Assuming all is well in acceptance testing, this same build will simply be pushed to production in 1 week with no further changes.**
+_Assuming all is well in acceptance testing, this same build will simply be pushed to production in 1 week with no further changes._
 
 ***
 
