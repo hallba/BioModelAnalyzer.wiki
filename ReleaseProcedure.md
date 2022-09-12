@@ -26,12 +26,13 @@ The run script will start a local client/server version on [local host 8224.](ht
 
 2. Run the 3 release prepration scripts to make sure the correct version numbers are in all the files. For each of these files, the top few lines contain user inputs where you need to amend your working directory, and also update the version to the release version.
 
+
 > deployment>.\PrepareClient.ps1
 
 > deployment>.\PrepareServer.ps1
 
 > deployment>.\PrepareStandalone.ps1
-
+![Release Updates](https://github.com/hallba/BioModelAnalyzer/blob/master/deployment/ReleaseUpdates.png)
 
 ### Tagging the version
 1. Check in all code
