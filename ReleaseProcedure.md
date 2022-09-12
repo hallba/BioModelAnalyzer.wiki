@@ -5,7 +5,7 @@
 * Update the [Release Notes](https://github.com/hallba/BioModelAnalyzer/blob/master/src/bma.client/ReleaseNotes.html)
 
 ## Create the release:
-1. Ensure you have the target version ready and built on your machine. Ensure it builds and runs with these scripts:
+* Ensure you have the target version ready and built on your machine. Ensure it builds and runs with these scripts:
 
 > .\PrepareRepository.ps1
 
@@ -15,7 +15,7 @@
 
 The run script will start a local client/server version on [local host 8224.](http://localhost:8224/)
 
-2. You also want to make that the client and server builds run. To do this:
+* You also want to make that the client and server builds run. To do this:
  - Open sln/BackendFunctions/BackendFunctions.sln
  - Run (ctrl-F5) BackendFunctions in Release mode.
  - Open sln/bmaclient/bmaclient.sln
@@ -24,7 +24,7 @@ The run script will start a local client/server version on [local host 8224.](ht
  - The server will run on 7071, you can check it is running with: [TestAPI](http://localhost:7071/api/ServerVersion)
 
 
-2. Run the 3 release prepration scripts to make sure the correct version numbers are in all the files. For each of these files, the top few lines contain user inputs where you need to amend your working directory, and also update the version to the release version. The scripts automatically insert the version numbers in the appropriate files.
+* Run the 3 release prepration scripts to make sure the correct version numbers are in all the files. For each of these files, the top few lines contain user inputs where you need to amend your working directory, and also update the version to the release version. The scripts automatically insert the version numbers in the appropriate files.
 
 ![Release Updates](https://github.com/hallba/BioModelAnalyzer/blob/master/deployment/ReleaseUpdates.png)
 
@@ -36,63 +36,63 @@ The run script will start a local client/server version on [local host 8224.](ht
 
 
 ## Tag the release
-1. Check in all code
-2. Pull to master
-3. Tag the version - from the git command line:
+* Check in all code
+* Pull to master
+* Tag the version - from the git command line:
 > git tag v1.13.2 (or whatever version)
 
 > git push origin --tags
-4. Create a "release" through the github web interface
-* On the [Releases](https://github.com/hallba/BioModelAnalyzer/releases) page Draft a new release
-* Create it from the tag and the code is automatically attached
+* Create a "release" through the github web interface
+  - On the [Releases](https://github.com/hallba/BioModelAnalyzer/releases) page Draft a new release
+  - Create it from the tag and the code is automatically attached
 
-5. Add the msi file to the candidate release. the msi file was build by the script PrepareStandalone.ps1 and can be found in the directory:
-- src/bma.client.installer/bma.install.msi
-- Check the timestamp is as you expect.
-Drag this into the Assets section of your release notes on the github website.
+* Add the msi file to the candidate release. the msi file was build by the script PrepareStandalone.ps1 and can be found in the directory:
+  - src/bma.client.installer/bma.install.msi
+  - Check the timestamp is as you expect.
+* Drag this into the Assets section of your release notes on the github website.
 
 ## Testing the release
-1. Check the bma.install.msi works
+* Check the bma.install.msi works
  - First uninstall the existing one (if it is a later version of the one installed it is fine but if you have been testing it may not be).
  - dbl-click on src/bma.client.installer/bma.install.msi
  - The application will run on [local host 8224](http://localhost:8224/)
-2. The Client/Server should work, in release, as per the instructions in "Create the Release".
-3. All versions - standalone and Client/Server should be acceptance tested with the following tests (##TODO##)
+* The Client/Server should work, in release, as per the instructions in "Create the Release".
+* All versions - standalone and Client/Server should be acceptance tested with the following tests (##TODO##)
 
 ## Pushing the release to staging
 **!!! Make sure you use the test versions of the publish profiles !!!**
 ### First the server 
-1. Open BioModelAnalyzer/sln/BackendFunctions/BackendFunctions.sln
-2. Go to the Publish page -> Build/Publish BackendFunctions
-3. Obtain the publish profile credentials either from Azure, or from the private UCL repository BmaCredentials. 
+* Open BioModelAnalyzer/sln/BackendFunctions/BackendFunctions.sln
+* Go to the Publish page -> Build/Publish BackendFunctions
+* Obtain the publish profile credentials either from Azure, or from the private UCL repository BmaCredentials. 
 
 >BmaCredentials/PublishProfiles/bmafunctionscoretest.PublishSettings
 
-4. The file should be changed to use "Web Deploy.pubxml" (it comes as Zip deploy by default).
-5. Press the "Publish" button.
-6. Once it says "successfully published, check this is correct with the function: [ServerVersion](https://bmafunctionscoretest.azurewebsites.net/api/ServerVersion)
+* The file should be changed to use "Web Deploy.pubxml" (it comes as Zip deploy by default).
+* Press the "Publish" button.
+* Once it says "successfully published, check this is correct with the function: [ServerVersion](https://bmafunctionscoretest.azurewebsites.net/api/ServerVersion)
 
 ### Finally the client (which includes the standalone version).
-1. Open BioModelAnalyzer/sln/bmaclient/bmaclient.sln
-2. Go to the Publish page -> Build/Publish bma.client
-3. Obtain the publish profile credentials either from Azure, or from the private UCL repository BmaCredentials. 
+* Open BioModelAnalyzer/sln/bmaclient/bmaclient.sln
+* Go to the Publish page -> Build/Publish bma.client
+* Obtain the publish profile credentials either from Azure, or from the private UCL repository BmaCredentials. 
 
 >BmaCredentials/PublishProfiles/bmainterfacetest.PublishSettings
 
-4. The file should be changed to use "Web Deploy.pubxml" (I think this is the default for this one).
-5. Press the "Publish" button.
-6. Once it says "successfully published", check this is correct with the function: [ServerVersion](https://bmafunctionscoretest.azurewebsites.net/api/ServerVersion)
-7. This will overwrite a config file with the publically available file for standalone testing in the public github repo. The UCL credentials are in the private UCL repository:
+* The file should be changed to use "Web Deploy.pubxml" (I think this is the default for this one).
+* Press the "Publish" button.
+* Once it says "successfully published", check this is correct with the function: [ServerVersion](https://bmafunctionscoretest.azurewebsites.net/api/ServerVersion)
+* This will overwrite a config file with the publically available file for standalone testing in the public github repo. The UCL credentials are in the private UCL repository:
 >BmaCredentials/WebConfigs/staging_web.config
 
-- Copy over the contents of this file onto the web.config file on the Azure server: Dashboard/bmainterfacetest/App Server Editor (preview) (press Go)
-- onto the file Web.config (it saves automatically).
+* Copy over the contents of this file onto the web.config file on the Azure server: Dashboard/bmainterfacetest/App Server Editor (preview) (press Go)
+* onto the file Web.config (it saves automatically).
 
 **Assuming all is well in acceptance testing, this same build will simply be pushed to production in 1 week with no further changes.**
 
 
 ## Acceptance testing #1: Staging
-- The staging version can be found here: [BMA Staging](https://bmainterfacetest.azurewebsites.net/)
+* The staging version can be found here: [BMA Staging](https://bmainterfacetest.azurewebsites.net/)
 ##TODO## Unclear now inform users - who? Give them a week.
 
 
