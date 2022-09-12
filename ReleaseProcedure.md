@@ -63,9 +63,14 @@ Drag this into the Assets section of your release notes on the github website.
 **!!! Make sure you use the test versions of the publish profiles !!!**
 ### First the server 
 1. Open BioModelAnalyzer/sln/BackendFunctions/BackendFunctions.sln
-Obtain the publish profile credentials either from Azure, or from the private UCL repositoru BmaCredentials. 
-The file should be changed to use "Ebb Deploy.pubxm" (it comes as Zip deploy by default).
+2. Obtain the publish profile credentials either from Azure, or from the private UCL repository BmaCredentials. 
+
 >BmaCredentials/PublishProfiles/bmafunctionscoretest.PublishSettings
+
+3. The file should be changed to use "Web Deploy.pubxml" (it comes as Zip deploy by default).
+4. Press the "Publish" button.
+5. Once it says "successfully published, check this is correct with the "ServerVersion" function: [Serverversion](https://bmafunctionscoretest.azurewebsites.net/api/ServerVersion)
+
 
 
 
