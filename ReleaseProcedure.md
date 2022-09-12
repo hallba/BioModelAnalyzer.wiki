@@ -89,7 +89,10 @@ Drag this into the Assets section of your release notes on the github website.
 - onto the file Web.config (it saves automatically).
 
 
-## Acceptance testing
+## Acceptance testing #1: Staging
+- The staging version can be found here: [BMA Staging](https://bmainterfacetest.azurewebsites.net/)
+##TODO## Unclear now inform users - who? Give them a week.
+
 
 ## Pushing the release to production
 
