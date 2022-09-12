@@ -88,6 +88,8 @@ Drag this into the Assets section of your release notes on the github website.
 - Copy over the contents of this file onto the web.config file on the Azure server: Dashboard/bmainterfacetest/App Server Editor (preview) (press Go)
 - onto the file Web.config (it saves automatically).
 
+**Assuming all is well in acceptance testing, this same build will simply be pushed to production in 1 week with no further changes.**
+
 
 ## Acceptance testing #1: Staging
 - The staging version can be found here: [BMA Staging](https://bmainterfacetest.azurewebsites.net/)
