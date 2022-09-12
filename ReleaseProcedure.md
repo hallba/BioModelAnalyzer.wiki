@@ -1,12 +1,12 @@
 # Releasing BMA to the Azure Website from UCL
 
-### Prior to release:
+## Prior to release:
 * Agree staging release and production release dates, with a week between them to allow for acceptance testing.
 * Update the [Release Notes](https://github.com/hallba/BioModelAnalyzer/blob/master/src/bma.client/ReleaseNotes.html)
 
 
-### Steps for a release:
-
+## Steps for a release:
+### Tagging the version
 1. Check in all code
 2. Pull to master
 3. Tag the version - from the git command line:
@@ -21,6 +21,7 @@
 
 &nbsp;&nbsp;&nbsp;(This will be disassociate from github - you need to reattach it to a branch if you want to make any changes.)
 
+### Building the version
 6. Now build the project, firstly preparing and building the project generally.
 > BioModelAnalyzer> .\PrepareRepository.ps1
 
@@ -30,6 +31,16 @@
 
 > BioModelAnalyzer> .\run.ps1
 
-7. There are 3 scripts to specifically prepare the rlease portion
+### Preparing the release
+7. There are 3 scripts to specifically prepare the release portion
+
+### Testing the release
+
+### Pushing the release to staging
+
+### Aceptance testing
+
+### Pushing the rlease to production
+
 
 
