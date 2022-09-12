@@ -3,7 +3,7 @@
 <details>
   <summary>Prior to release:</span>.</summary>
 
-  -
+ ---
  * Agree staging release and production release dates, with a week between them to allow for acceptance testing.
  * Update the [Release Notes](https://github.com/hallba/BioModelAnalyzer/blob/master/src/bma.client/ReleaseNotes.html)
 </details>
@@ -14,6 +14,7 @@
 <details>
   <summary>Create the release:</summary>
 
+ ---
 * Ensure you have the target version ready and built on your machine. Ensure it builds and runs with these scripts:
 
 > .\PrepareRepository.ps1
@@ -50,6 +51,7 @@
 <details>
   <summary>Tag the release:</summary>
 
+ ---
 * Check in all code
 * Pull to master
 * Tag the version - from the git command line:
@@ -72,6 +74,7 @@
 <details>
   <summary>Testing the release:</summary>
 
+ ---
 * Check the bma.install.msi works
   - First uninstall the existing one (if it is a later version of the one installed it is fine but if you have been testing it may not be).
   - dbl-click on src/bma.client.installer/bma.install.msi
@@ -86,6 +89,7 @@
 <details>
   <summary>Pushing the release to staging:</summary>
 
+ ---
 **!!! Make sure you use the test versions of the publish profiles !!!**
 ### First the server 
 * Open BioModelAnalyzer/sln/BackendFunctions/BackendFunctions.sln
@@ -124,6 +128,7 @@
 <details>
   <summary>Acceptance testing #1: Staging:</summary>
 
+ ---
 * The staging version can be found here: [BMA Staging](https://bmainterfacetest.azurewebsites.net/)
 * Users emailed to inform about the release, with a request to feedback any problems within 1 week.
 </details>
@@ -167,6 +172,7 @@ Very similar to the push to staging, but **!!! make sure you use the production 
 <details>
   <summary>Acceptance testing #2: Production:</summary>
 
+ ---
 **A sanity check to be performed for final acceptance testing**
 ##TODO## release confirmed by email?
 </details>
