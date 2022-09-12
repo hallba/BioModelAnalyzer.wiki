@@ -81,10 +81,9 @@
 
 * The file should be changed to use "Web Deploy.pubxml" (I think this is the default for this one).
 * Press the "Publish" button.
-* Once it says "successfully published", check this is correct with the function: [ServerVersion](https://bmafunctionscoretest.azurewebsites.net/api/ServerVersion)
+* It automatically opens the client web api: [Staging BMA](https://bmainterfacetest.azurewebsites.net/)
 * This will overwrite a config file with the publically available file for standalone testing in the public github repo. The UCL credentials are in the private UCL repository:
 >BmaCredentials/WebConfigs/staging_web.config
-
 * Copy over the contents of this file onto the web.config file on the Azure server: Dashboard/bmainterfacetest/App Server Editor (preview) (press Go)
   - onto the file Web.config (it saves automatically).
 
@@ -93,10 +92,40 @@
 
 ## Acceptance testing #1: Staging
 * The staging version can be found here: [BMA Staging](https://bmainterfacetest.azurewebsites.net/)
-##TODO## Unclear now inform users - who? Give them a week.
+* Users emailed to inform about the release, with a request to feedback any problems within 1 week.
 
 
 ## Pushing the release to production
+Very similar to the push to staging, but **!!! make sure you use the production versions of the publish profiles !!!**
+### First the server 
+* Open BioModelAnalyzer/sln/BackendFunctions/BackendFunctions.sln
+* Go to the Publish page -> Build/Publish BackendFunctions
+* Obtain the publish profile credentials either from Azure, or from the private UCL repository BmaCredentials. 
+
+>BmaCredentials/PublishProfiles/bmafunctionscore.PublishSettings
+
+* The file should be changed to use "Web Deploy.pubxml" (it comes as Zip deploy by default).
+* Press the "Publish" button.
+* Once it says "successfully published, check this is correct with the function: [ServerVersion](https://bmafunctionscore.azurewebsites.net/api/ServerVersion)
+
+### Finally the client (which includes the standalone version).
+* Open BioModelAnalyzer/sln/bmaclient/bmaclient.sln
+* Go to the Publish page -> Build/Publish bma.client
+* Obtain the publish profile credentials either from Azure, or from the private UCL repository BmaCredentials. 
+
+>BmaCredentials/PublishProfiles/bmainterface.PublishSettings
+
+* The file should be changed to use "Web Deploy.pubxml" (I think this is the default for this one).
+* Press the "Publish" button.
+* It automatically opens the client web api: [Production BMA](https://biomodelanalyzer.org/)
+* This will overwrite a config file with the publically available file for standalone testing in the public github repo. The UCL credentials are in the private UCL repository:
+>BmaCredentials/WebConfigs/production_web.config
+* Copy over the contents of this file onto the web.config file on the Azure server: Dashboard/bmainterface/App Server Editor (preview) (press Go)
+  - onto the file Web.config (it saves automatically).
+
+**A sanity check to be performed for final acceptance testing**
+##TODO## release confrimed by email?
+
 
 
 
