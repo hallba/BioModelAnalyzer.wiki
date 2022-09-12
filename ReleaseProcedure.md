@@ -1,20 +1,10 @@
 # Releasing BMA to the Azure Website from UCL
 
 <details>
-  <summary>Click me</summary>
+  <summary>Prior to release:</summary>
   
-  ### Heading
-  1. Foo
-  2. Bar
-     * Baz
-     * Qux
-
-  ### Some Code
-  ```js
-  function logSomething(something) {
-    console.log('Something', something);
-  }
-  ```
+ * Agree staging release and production release dates, with a week between them to allow for acceptance testing.
+ * Update the [Release Notes](https://github.com/hallba/BioModelAnalyzer/blob/master/src/bma.client/ReleaseNotes.html)
 </details>
 
 ## Prior to release:
