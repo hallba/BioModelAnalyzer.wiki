@@ -138,6 +138,7 @@
 <details>
   <summary>Pushing the release to production:</summary>
 
+---
 Very similar to the push to staging, but **!!! make sure you use the production versions of the publish profiles !!!**
 ### First the server 
 * Open BioModelAnalyzer/sln/BackendFunctions/BackendFunctions.sln
