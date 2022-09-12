@@ -1,9 +1,9 @@
 # Releasing BMA to the Azure Website from UCL
 
 <details>
-  <summary><span style="color:blue">some *blue* text</span>.</summary>
+  <summary>Prior to release:</span>.</summary>
 
-  
+  ***
  * Agree staging release and production release dates, with a week between them to allow for acceptance testing.
  * Update the [Release Notes](https://github.com/hallba/BioModelAnalyzer/blob/master/src/bma.client/ReleaseNotes.html)
 </details>
