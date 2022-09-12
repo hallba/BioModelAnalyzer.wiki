@@ -123,8 +123,9 @@ Very similar to the push to staging, but **!!! make sure you use the production 
 * Copy over the contents of this file onto the web.config file on the Azure server: Dashboard/bmainterface/App Server Editor (preview) (press Go)
   - onto the file Web.config (it saves automatically).
 
+## Acceptance testing #2: Production
 **A sanity check to be performed for final acceptance testing**
-##TODO## release confrimed by email?
+##TODO## release confirmed by email?
 
 
 
