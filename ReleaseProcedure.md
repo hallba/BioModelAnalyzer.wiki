@@ -60,6 +60,15 @@ Drag this into the Assets section of your release notes on the github website.
 3. All versions - standalone and Client/Server should be acceptance tested with the following tests (##TODO##)
 
 ## Pushing the release to staging
+**!!! Make sure you use the test versions of the publish profiles !!!**
+### First the server 
+1. Open BioModelAnalyzer/sln/BackendFunctions/BackendFunctions.sln
+Obtain the publish profile credentials either from Azure, or from the private UCL repositoru BmaCredentials. 
+The file should be changed to use "Ebb Deploy.pubxm" (it comes as Zip deploy by default).
+>BmaCredentials/PublishProfiles/bmafunctionscoretest.PublishSettings
+
+
+
 
 ## Acceptance testing
 
