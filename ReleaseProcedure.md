@@ -13,15 +13,15 @@
 
 > .\run.ps1
 
-The run script will start a local client/server version on [local host 8224.](http://localhost:8224/)
+  - The run script will start a local client/server version on [local host 8224.](http://localhost:8224/)
 
 * You also want to make that the client and server builds run. To do this:
- - Open sln/BackendFunctions/BackendFunctions.sln
- - Run (ctrl-F5) BackendFunctions in Release mode.
- - Open sln/bmaclient/bmaclient.sln
- - Run (ctrl-F5) bma.client in Release mode.
- - The client is hosted on [localhost 33584](http://localhost:33584/)
- - The server will run on 7071, you can check it is running with: [TestAPI](http://localhost:7071/api/ServerVersion)
+  - Open sln/BackendFunctions/BackendFunctions.sln
+  - Run (ctrl-F5) BackendFunctions in Release mode.
+  - Open sln/bmaclient/bmaclient.sln
+  - Run (ctrl-F5) bma.client in Release mode.
+  - The client is hosted on [localhost 33584](http://localhost:33584/)
+  - The server will run on 7071, you can check it is running with: [TestAPI](http://localhost:7071/api/ServerVersion)
 
 
 * Run the 3 release prepration scripts to make sure the correct version numbers are in all the files. For each of these files, the top few lines contain user inputs where you need to amend your working directory, and also update the version to the release version. The scripts automatically insert the version numbers in the appropriate files.
@@ -53,9 +53,9 @@ The run script will start a local client/server version on [local host 8224.](ht
 
 ## Testing the release
 * Check the bma.install.msi works
- - First uninstall the existing one (if it is a later version of the one installed it is fine but if you have been testing it may not be).
- - dbl-click on src/bma.client.installer/bma.install.msi
- - The application will run on [local host 8224](http://localhost:8224/)
+  - First uninstall the existing one (if it is a later version of the one installed it is fine but if you have been testing it may not be).
+  - dbl-click on src/bma.client.installer/bma.install.msi
+  - The application will run on [local host 8224](http://localhost:8224/)
 * The Client/Server should work, in release, as per the instructions in "Create the Release".
 * All versions - standalone and Client/Server should be acceptance tested with the following tests (##TODO##)
 
@@ -86,7 +86,7 @@ The run script will start a local client/server version on [local host 8224.](ht
 >BmaCredentials/WebConfigs/staging_web.config
 
 * Copy over the contents of this file onto the web.config file on the Azure server: Dashboard/bmainterfacetest/App Server Editor (preview) (press Go)
-* onto the file Web.config (it saves automatically).
+  - onto the file Web.config (it saves automatically).
 
 **Assuming all is well in acceptance testing, this same build will simply be pushed to production in 1 week with no further changes.**
 
