@@ -3,9 +3,16 @@
 ## Prior to release:
 * Agree staging release and production release dates, with a week between them to allow for acceptance testing.
 * Update the [Release Notes](https://github.com/hallba/BioModelAnalyzer/blob/master/src/bma.client/ReleaseNotes.html)
+> deployment>.\PrepareClient.ps1
+> deployment>.\PrepareServer.ps1
+> deployment>.\PrepareStandalone.ps1
 
 
 ## Steps for a release:
+1. Ensure you have the target version ready.
+2. Run the 3 release prepration scripts to make sure the correct version numbers are in all the files. For each of these files, the top few lines contain user inputs where you need to amend your working directory, and also update the version to the release version.
+
+
 ### Tagging the version
 1. Check in all code
 2. Pull to master
@@ -32,7 +39,10 @@
 > BioModelAnalyzer> .\run.ps1
 
 ### Preparing the release
-7. There are 3 scripts to specifically prepare the release portion
+7. There are 3 scripts to specifically prepare the release portion. They are ps1 scripts that call upon python scripts for some file manipulation.
+* Navigate to /deployment/
+* Open PrepareClient.ps1
+* At the top there are some user params - change directories as necessary, but most importantly change the release version. The script will update the release version in all the necessary places.
 
 ### Testing the release
 
