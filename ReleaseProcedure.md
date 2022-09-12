@@ -38,9 +38,9 @@
 
 ### Pushing the release to staging
 
-### Aceptance testing
+### Acceptance testing
 
-### Pushing the rlease to production
+### Pushing the release to production
 
 
 
