@@ -31,8 +31,8 @@
   - The run script will start a local client/server version on [local host 8224.](http://localhost:8224/)
 
 * You also want to make that the client and server builds run. To do this:
-  - Open sln/BackendFunctions/BackendFunctions.sln
-  - Run (ctrl-F5) BackendFunctions in Release mode.
+  - Open sln/BackendFunctions/BackendFunctions.sln, clean and rebuild.
+  - Run (ctrl-F5) BackendFunctions in Release mode, clean and rebuild.
   - Open sln/bmaclient/bmaclient.sln
   - Run (ctrl-F5) bma.client in Release mode.
   - The client is hosted on [localhost 33584](http://localhost:33584/)
@@ -52,6 +52,8 @@
 </details>
 
 ***
+
+_Note that the regression tests won't work once the Backend has been created for release due to some version circularity still being resolved._
 
 <details>
   <summary>Tag the release:</summary>
