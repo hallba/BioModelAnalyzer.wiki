@@ -8,5 +8,5 @@ Step-by-step guide to producing a BMA release.
 []
 
 # Linux build
-Information on the multiplatform console application.
+Information on the multi-platform BMA console application.
 []
