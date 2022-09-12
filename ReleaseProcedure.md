@@ -89,7 +89,7 @@
 
 **Assuming all is well in acceptance testing, this same build will simply be pushed to production in 1 week with no further changes.**
 
-
+<summary>Click me</summary>
 ## Acceptance testing #1: Staging
 * The staging version can be found here: [BMA Staging](https://bmainterfacetest.azurewebsites.net/)
 * Users emailed to inform about the release, with a request to feedback any problems within 1 week.
