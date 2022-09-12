@@ -63,16 +63,30 @@ Drag this into the Assets section of your release notes on the github website.
 **!!! Make sure you use the test versions of the publish profiles !!!**
 ### First the server 
 1. Open BioModelAnalyzer/sln/BackendFunctions/BackendFunctions.sln
-2. Obtain the publish profile credentials either from Azure, or from the private UCL repository BmaCredentials. 
+2. Go to the Publish page -> Build/Publish BackendFunctions
+3. Obtain the publish profile credentials either from Azure, or from the private UCL repository BmaCredentials. 
 
 >BmaCredentials/PublishProfiles/bmafunctionscoretest.PublishSettings
 
-3. The file should be changed to use "Web Deploy.pubxml" (it comes as Zip deploy by default).
-4. Press the "Publish" button.
-5. Once it says "successfully published, check this is correct with the "ServerVersion" function: [Serverversion](https://bmafunctionscoretest.azurewebsites.net/api/ServerVersion)
+4. The file should be changed to use "Web Deploy.pubxml" (it comes as Zip deploy by default).
+5. Press the "Publish" button.
+6. Once it says "successfully published, check this is correct with the function: [ServerVersion](https://bmafunctionscoretest.azurewebsites.net/api/ServerVersion)
 
+### Finally the client (which includes the standalone version).
+1. Open BioModelAnalyzer/sln/bmaclient/bmaclient.sln
+2. Go to the Publish page -> Build/Publish bma.client
+3. Obtain the publish profile credentials either from Azure, or from the private UCL repository BmaCredentials. 
 
+>BmaCredentials/PublishProfiles/bmainterfacetest.PublishSettings
 
+4. The file should be changed to use "Web Deploy.pubxml" (I think this is the default for this one).
+5. Press the "Publish" button.
+6. Once it says "successfully published", check this is correct with the function: [ServerVersion](https://bmafunctionscoretest.azurewebsites.net/api/ServerVersion)
+7. This will overwrite a config file with the publically available file for standalone testing in the public github repo. The UCL credentials are in the private UCL repository:
+>BmaCredentials/WebConfigs/staging_web.config
+
+- Copy over the contents of this file onto the web.config file on the Azure server: Dashboard/bmainterfacetest/App Server Editor (preview) (press Go)
+- onto the file Web.config (it saves automatically).
 
 
 ## Acceptance testing
