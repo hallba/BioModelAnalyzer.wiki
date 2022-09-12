@@ -6,6 +6,7 @@
  ---
  * Agree staging release and production release dates, with a week between them to allow for acceptance testing.
  * Update the [Release Notes](https://github.com/hallba/BioModelAnalyzer/blob/master/src/bma.client/ReleaseNotes.html)
+ * Test the release: the regression tests are in the bmaclient solution, in the folder Tests, Right-click and select run tests.
 </details>
 
 
