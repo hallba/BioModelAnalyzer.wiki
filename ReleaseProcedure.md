@@ -68,7 +68,9 @@
 
 ***
 
-## Testing the release
+<details>
+  <summary>Testing the release:</summary>
+
 * Check the bma.install.msi works
   - First uninstall the existing one (if it is a later version of the one installed it is fine but if you have been testing it may not be).
   - dbl-click on src/bma.client.installer/bma.install.msi
@@ -76,7 +78,13 @@
 * The Client/Server should work, in release, as per the instructions in "Create the Release".
 * All versions - standalone and Client/Server should be acceptance tested with the following tests (##TODO##)
 
-## Pushing the release to staging
+</details>
+
+***
+
+<details>
+  <summary>Pushing the release to staging:</summary>
+
 **!!! Make sure you use the test versions of the publish profiles !!!**
 ### First the server 
 * Open BioModelAnalyzer/sln/BackendFunctions/BackendFunctions.sln
@@ -104,14 +112,26 @@
 * Copy over the contents of this file onto the web.config file on the Azure server: Dashboard/bmainterfacetest/App Server Editor (preview) (press Go)
   - onto the file Web.config (it saves automatically).
 
+</details>
+
+***
+
 **Assuming all is well in acceptance testing, this same build will simply be pushed to production in 1 week with no further changes.**
 
-## Acceptance testing #1: Staging
+***
+
+<details>
+  <summary>Acceptance testing #1: Staging:</summary>
+
 * The staging version can be found here: [BMA Staging](https://bmainterfacetest.azurewebsites.net/)
 * Users emailed to inform about the release, with a request to feedback any problems within 1 week.
+</details>
 
+***
 
-## Pushing the release to production
+<details>
+  <summary>Pushing the release to production:</summary>
+
 Very similar to the push to staging, but **!!! make sure you use the production versions of the publish profiles !!!**
 ### First the server 
 * Open BioModelAnalyzer/sln/BackendFunctions/BackendFunctions.sln
@@ -139,9 +159,18 @@ Very similar to the push to staging, but **!!! make sure you use the production 
 * Copy over the contents of this file onto the web.config file on the Azure server: Dashboard/bmainterface/App Server Editor (preview) (press Go)
   - onto the file Web.config (it saves automatically).
 
-## Acceptance testing #2: Production
+</details>
+
+***
+
+<details>
+  <summary>Acceptance testing #2: Production:</summary>
+
 **A sanity check to be performed for final acceptance testing**
 ##TODO## release confirmed by email?
+</details>
+
+***
 
 
 
