@@ -12,6 +12,10 @@
   -  Rebuild-all in debug x86
   -  in the folder Tests, Right-click and select "Run Tests".
   -  The Tests must be run before the rest of the release is prepared as they are run on the debug build.
+
+
+_Note that the regression tests won't work once the Backend has been created for release due to some version circularity still being resolved._
+
 </details>
 
 ***
@@ -52,8 +56,6 @@
 </details>
 
 ***
-
-_Note that the regression tests won't work once the Backend has been created for release due to some version circularity still being resolved._
 
 <details>
   <summary>Tag the release:</summary>
