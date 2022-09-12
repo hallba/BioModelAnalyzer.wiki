@@ -7,7 +7,7 @@ A set of tutorials not yet formalized into user documentation
 [Tutorials](https://github.com/hallba/BioModelAnalyzer/wiki/Tutorials)
 
 # UCL Onboarding
-[Onboarding](https://github.com/hallba/BioModelAnalyzer/wiki/Tutorials)
+[UCL-Onboarding](https://github.com/hallba/BioModelAnalyzer/wiki/UCL-Onboarding)
 
 # BMA Development Bulletins
 
