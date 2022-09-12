@@ -3,14 +3,32 @@
 ## Prior to release:
 * Agree staging release and production release dates, with a week between them to allow for acceptance testing.
 * Update the [Release Notes](https://github.com/hallba/BioModelAnalyzer/blob/master/src/bma.client/ReleaseNotes.html)
-> deployment>.\PrepareClient.ps1
-> deployment>.\PrepareServer.ps1
-> deployment>.\PrepareStandalone.ps1
-
 
 ## Steps for a release:
-1. Ensure you have the target version ready.
+1. Ensure you have the target version ready and built on your machine. Ensure it builds and runs with these scripts:
+
+> .\PrepareRepository.ps1
+
+> .\build.ps1
+
+> .\run.ps1
+
+The run script will start a local client/server version on [local host 8224.](http://localhost:8224/)
+
+2. You also want to make that the client and server builds run. To do this:
+ - Open sln/BackendFunctions/BackendFunctions.sln
+ - Run (ctrl-F5) BackendFunctions in Release mode.
+ - Open sln/bmaclient/bmaclient.sln
+ - Run (ctrl-F5) bma.client in Release mode.
+
+
 2. Run the 3 release prepration scripts to make sure the correct version numbers are in all the files. For each of these files, the top few lines contain user inputs where you need to amend your working directory, and also update the version to the release version.
+
+> deployment>.\PrepareClient.ps1
+
+> deployment>.\PrepareServer.ps1
+
+> deployment>.\PrepareStandalone.ps1
 
 
 ### Tagging the version
