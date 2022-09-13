@@ -80,6 +80,7 @@ Navigate to deployment, make sure the version and directory are correct in the p
 
 ### For vCLIENT and vSERVER
 They work together - by default, the client web.config is set to 
+
 `<add key="BackEndUrl" value="http://localhost:7071"/> `
 
 It can be changed to test the staging or production servers if necessary with either of
