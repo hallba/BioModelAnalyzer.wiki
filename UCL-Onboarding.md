@@ -7,5 +7,4 @@ A brief guide to the code structure and development environment for BMA.
 Step-by-step guide to producing a BMA release: [Releasing](https://github.com/hallba/BioModelAnalyzer/wiki/ReleaseProcedure)
 
 # Linux build
-Information on the multi-platform BMA console application.
-[]
+Information on the multi-platform BMA console application, [LinuxBuild](https://github.com/hallba/BioModelAnalyzer/wiki/LinuxBuild)
