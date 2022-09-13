@@ -116,7 +116,7 @@ The msi file is the installer than can be downloaded from the web for a standalo
 
  ---
 **!!! Make sure you use the test versions of the publish profiles !!!**
-### First the server 
+### First vSERVER
 * Open BioModelAnalyzer/sln/BackendFunctions/BackendFunctions.sln
 * Go to the Publish page -> Build/Publish BackendFunctions
 * Obtain the publish profile credentials either from Azure, or from the private UCL repository BmaCredentials. 
@@ -127,7 +127,7 @@ The msi file is the installer than can be downloaded from the web for a standalo
 * Press the "Publish" button.
 * Once it says "successfully published, check this is correct with the function: [ServerVersion](https://bmafunctionscoretest.azurewebsites.net/api/ServerVersion)
 
-### Finally the client (which includes the standalone version).
+### Finally vCLIENT(which includes the standalone version).
 * Open BioModelAnalyzer/sln/bmaclient/bmaclient.sln
 * Go to the Publish page -> Build/Publish bma.client
 * Obtain the publish profile credentials either from Azure, or from the private UCL repository BmaCredentials. 
