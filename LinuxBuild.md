@@ -5,6 +5,8 @@ The project can be found in the root directory as **BmaLinux/** and Contains 4 f
 This directory can be copied and built elsewhere - and it was created in VS2022 to be consistent with any msbuild installations on new mac and linux installations and does not require any of the preparitory scripts that the rest of the projects need.
 
 This has these 4 projects, in dependency order:
+```
 BioCheckConsoleMulti - the main executable (F#)
 BioCheckAnalyzerMulti (F#) and Z3testMulti (F#)
 BioCheckAnalyzerCommonMulti (C#)
+```
