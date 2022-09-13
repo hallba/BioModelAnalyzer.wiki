@@ -87,7 +87,7 @@ Navigate to deployment, make sure the version and directory are correct in the p
 
  ---
 The msi file is the installer than can be downloaded from the web for a standalone installation.
-* Add the msi file to the candidate release. the msi file was build by the script PrepareStandalone.ps1 and can be found in the directory:
+* Add the msi file to the candidate release. The msi file was build by the script PrepareStandalone.ps1 and can be found in the directory:
   - src/bma.client.installer/bma.install.msi
   - Check the timestamp is as you expect.
 * Drag this into the Assets section of your release notes on the github website.
