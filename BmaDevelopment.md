@@ -48,7 +48,7 @@ This packages together client code from **src/bma.client** and server code from 
 
 # Console version
 
-The console version is build as part of the standalone version for release (see release procedure). For the console version alone, the solution is **sln/BioCheckConsole**  and includes the main project **BioCheckConsole**, along with **BioCheckAnaylzerCommon** which exposes functions to BioCheckConsole, **BioCheckAnalyzer** which does the main analytic work, along with external libraries **Attractors** and **Cudd** (these externals have windows ties).
+The console version is built as part of the standalone version for release (see release procedure). For the console version alone, the solution is **sln/BioCheckConsole**  and includes the main project **BioCheckConsole**, along with **BioCheckAnaylzerCommon** which exposes functions to BioCheckConsole, **BioCheckAnalyzer** which does the main analytic work, along with external libraries **Attractors** and **Cudd** (these externals have windows ties).
 
 
 # Client 
@@ -79,6 +79,8 @@ When running the server for testing on your machine, run the **Core/BackendFunct
 The code exposes functions written in F# via some C# interfaces, ultimately to either Azure Functions via the BackendFunctions project, or in the Console and Standalone projects these same files are exposed in the non `"_standart"` projects.
 
 # Regression tests
+The md for the project has the information on testing:
+[BMA Testing](https://github.com/hallba/BioModelAnalyzer#how-to-test-and-validate)
 
 
 # When things go wrong
