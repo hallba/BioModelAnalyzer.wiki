@@ -165,7 +165,7 @@ _Assuming all is well in acceptance testing, this same build will simply be push
 
 ---
 Very similar to the push to staging, but **!!! make sure you use the production versions of the publish profiles !!!**
-### First the server 
+### First the vSERVER
 * Open BioModelAnalyzer/sln/BackendFunctions/BackendFunctions.sln
 * Go to the Publish page -> Build/Publish BackendFunctions
 * Obtain the publish profile credentials either from Azure, or from the private UCL repository BmaCredentials. 
@@ -176,7 +176,7 @@ Very similar to the push to staging, but **!!! make sure you use the production 
 * Press the "Publish" button.
 * Once it says "successfully published, check this is correct with the function: [ServerVersion](https://bmafunctionscore.azurewebsites.net/api/ServerVersion)
 
-### Finally the client (which includes the standalone version).
+### Finally the vCLIENT(which includes the standalone version).
 * Open BioModelAnalyzer/sln/bmaclient/bmaclient.sln
 * Go to the Publish page -> Build/Publish bma.client
 * Obtain the publish profile credentials either from Azure, or from the private UCL repository BmaCredentials. 
