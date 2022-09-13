@@ -18,6 +18,11 @@ The other tie to windows is via some of the third party dlls used - specifically
 
 The version currently being used is VS2019 and the scripts have been updated to reflect this.
 
+# Languages
+
+The project is written in C#, F#, C++, C, javascript, typesript, html, css - and I added a little bit of python for the release scripts.
+
+
 # Powershell Scripts
 
 There are a set of powershell script to prepare the builds. One set are in the root directory and these should be run when a clone is first created to prepare all the files.
