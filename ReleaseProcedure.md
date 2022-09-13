@@ -77,6 +77,14 @@ Navigate to deployment, make sure the version and directory are correct in the p
 
 Navigate to deployment, make sure the version and directory are correct in the ps1 files (see image above) - the scripts automatically update the version in all the appropriate files.
 > deployment>.\PrepareServer.ps1
+
+### For vCLIENT and vSERVER
+They work together - by default, the client web.config is set to 
+> <add key="BackEndUrl" value="http://localhost:7071"/> 
+
+It can be changed to test the staging or production servers if necessary with either of
+> <!--<add key="BackEndUrl" value="https://bmafunctionscoretest.azurewebsites.net"/>	 -->
+> <!-- <add key="BackEndUrl" value="https://bmafunctionscore.azurewebsites.net"/>	 -->
  
 </details>
 
