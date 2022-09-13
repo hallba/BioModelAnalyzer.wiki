@@ -47,7 +47,7 @@ _Note that the regression tests won't work once the Backend has been created for
   <summary>Create the release:</summary>
 
  ---
-* github now contains a good clean ready to release version. You can vlone this verion into 2 clean directories, I will call them vCLIENT and vSERVER. Note this is not _necessary _as you can release both from the same repo installation, but when publishing to Azure a build is automatically run - this way you can ensure that the same version is published to staging and production by having nothing else built between times.
+* Github now contains a good clean ready to release version. You can clone this verion into 2 clean directories, e.g. vCLIENT and vSERVER. Note this is not _necessary _as you can release both from the same repo installation, but when publishing to Azure a build is automatically run - this way you can ensure that the same version is published to staging and production by having nothing else built between times.
 
 ### For BOTH versions run the preparitory scripts:
 > .\PrepareRepository.ps1
