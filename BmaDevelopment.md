@@ -48,17 +48,29 @@ This packages together client code from **src/bma.client** and server code from 
 
 # Console version
 
+The console version is build as part of the standalone version for release (see release procedure). For the console version alone, the solution is **sln/BioCheckConsole**  and includes the main project **BioCheckConsole**, along with **BioCheckAnaylzerCommon** which exposes functions to BioCheckConsole, **BioCheckAnalyzer** which does the main analytic work, along with external libraries **Attractors** and **Cudd** (these externals have windows ties).
 
 
 # Client 
 
+This is in the project sln/bmaclient and contains a complex set of projects. primarily you need to run:
+* **bma.client** to debug/test the client web app, which hosts on [33584](http://localhost:33584/) and needs a backend running, configured in the web.config to be the localhost of the server (below) by default.
+* **bma.selfhost** to test the integrated client-server-in-one, which hosts on [8224](http://localhost:8224/)
 
 
-# Backend
+
+# Backend/Server
+This is the project **sln/BackendFunctions** and has a similar structure of code dependencies to the console version, but  using the projects with "_Standart". The projects are, from top to bottom very roughly: 
+Core:BackendFunctions ->BackendUtilities_Core->
+Standart:BmaBioCheckAnalyzer_Standart->BioCheckAnalyzer_Standart->BioCheckAnalyzerCommon_Standart->JobsRunner_Standart
+
+(There should also be references to z3, cudd and attractors)
+
+When running the server for testing on your machine, run the Core/BackendFunctions project. It hosts on 7071.
 
 
 # Regression tests
 
 
 # When things go wrong
-The github version should be good and reproduceable. Sometimes circular and incompatible dependencies can cause some aspects of the build not to work: e.g. after buiilding the Azure functions server project **sln/BackendFunctions** the regression tests sometimes no longer work. Get a clean newly cloned build and try agian when such things happen. There is a ps1 script **Clean.ps1** that tries to clean the build - it deletes all the obj directories - but there is something that it is missing so if you find it please update this script. 
+The github version should be good and reproduceable. Sometimes circular and incompatible dependencies can cause some aspects of the build not to work: e.g. after buiilding the Azure functions server project **sln/BackendFunctions** the regression tests sometimes no longer work. Get a clean newly cloned build and try again when such things happen. There is a ps1 script **Clean.ps1** that tries to clean the build - it deletes all the obj directories - but there is something that it is missing so if you find it please update this script. 
