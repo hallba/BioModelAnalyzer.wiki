@@ -65,6 +65,7 @@ _Note that the regression tests won't work once the Backend has been created for
 * Pull to master
 * Tag the version - from the git command line:
 > git tag v1.13.2 (or whatever version)
+(n.b. to checkout a specific tag not in a branch call git checkout tags/v1.12.2 )
 
 > git push origin --tags
 * Create a "release" through the github web interface
