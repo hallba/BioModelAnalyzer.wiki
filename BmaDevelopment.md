@@ -20,7 +20,7 @@ The version currently being used is VS2019 and the scripts have been updated to 
 
 # Languages
 
-The project is written in C#, F#, C++, C, javascript, typesript, html, css - and I added a little bit of python for the release scripts.
+The project is written in C#, F#, C++, C, javascript, typesript, html, css, powerscript - and I added a little bit of python for the release scripts.
 
 
 # Powershell Scripts
