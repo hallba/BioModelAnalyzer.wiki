@@ -62,11 +62,13 @@ This is in the project sln/bmaclient and contains a complex set of projects. pri
 # Backend/Server
 This is the project **sln/BackendFunctions** and has a similar structure of code dependencies to the console version, but  using the projects with "_Standart". The projects are, from top to bottom very roughly: 
 
+```
 Core:BackendFunctions ->BackendUtilities_Core->
 
 Standart:BmaBioCheckAnalyzer_Standart->BioCheckAnalyzer_Standart->BioCheckAnalyzerCommon_Standart->JobsRunner_Standart
 
 (There should also be references to z3, cudd and attractors)
+```
 
 When running the server for testing on your machine, run the Core/BackendFunctions project. It hosts on 7071.
 
