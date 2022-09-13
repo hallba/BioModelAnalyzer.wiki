@@ -70,7 +70,7 @@ Standart:BmaBioCheckAnalyzer_Standart->BioCheckAnalyzer_Standart->BioCheckAnalyz
 (There should also be references to z3, cudd and attractors)
 ```
 
-When running the server for testing on your machine, run the Core/BackendFunctions project. It hosts on 7071.
+When running the server for testing on your machine, run the Core/BackendFunctions project. It hosts on 7071, with the functions available in the manner of [ServerVersion](http://localhost:7071/api/ServerVersion/)
 
 
 # Regression tests
