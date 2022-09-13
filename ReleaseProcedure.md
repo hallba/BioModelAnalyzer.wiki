@@ -6,6 +6,10 @@
  ---
  * Agree staging release and production release dates, with a week between them to allow for acceptance testing.
  * Update the [Release Notes](https://github.com/hallba/BioModelAnalyzer/blob/master/src/bma.client/ReleaseNotes.html)
+ * Update the version number in the 3 prepare scripts: 
+
+![Release Updates](https://github.com/hallba/BioModelAnalyzer/blob/master/deployment/ReleaseUpdates.png)
+
  * Test the release: the regression tests are in the bmaclient solution
 >BioModelAnalyzer/sln/bmaclient/bmaclient.sln
 
@@ -16,43 +20,6 @@
 
 _Note that the regression tests won't work once the Backend has been created for release due to some version circularity still being resolved._
 
-</details>
-
-***
-
-<details>
-  <summary>Create the release:</summary>
-
- ---
-* Ensure you have the target version ready and built on your machine. Ensure it builds and runs with these scripts:
-
-> .\PrepareRepository.ps1
-
-> .\build.ps1
-
-> .\run.ps1
-
-  - The run script will start a local client/server version on [local host 8224.](http://localhost:8224/)
-
-* You also want to make that the client and server builds run. To do this:
-  - Open sln/BackendFunctions/BackendFunctions.sln, clean and rebuild.
-  - Run (ctrl-F5) BackendFunctions in Release mode, clean and rebuild.
-  - Open sln/bmaclient/bmaclient.sln
-  - Run (ctrl-F5) bma.client in Release mode.
-  - The client is hosted on [localhost 33584](http://localhost:33584/)
-  - The server will run on 7071, you can check it is running with: [TestAPI](http://localhost:7071/api/ServerVersion)
-
-
-* Run the 3 release prepration scripts to make sure the correct version numbers are in all the files. For each of these files, the top few lines contain user inputs where you need to amend your working directory, and also update the version to the release version. The scripts automatically insert the version numbers in the appropriate files.
-
-![Release Updates](https://github.com/hallba/BioModelAnalyzer/blob/master/deployment/ReleaseUpdates.png)
-
-> deployment>.\PrepareClient.ps1
-
-> deployment>.\PrepareServer.ps1
-
-> deployment>.\PrepareStandalone.ps1
-  
 </details>
 
 ***
@@ -72,6 +39,52 @@ _Note that the regression tests won't work once the Backend has been created for
   - On the [Releases](https://github.com/hallba/BioModelAnalyzer/releases) page Draft a new release
   - Create it from the tag and the code is automatically attached
 
+</details>
+
+***
+
+<details>
+  <summary>Create the release:</summary>
+
+ ---
+* github now contains a good clean ready to release version. You can vlone this verion into 2 clean directories, I will call them vCLIENT and vSERVER. Note this is not _necessary _as you can release both from the same repo installation, but when publishing to Azure a build is automatically run - this way you can ensure that the same version is published to staging and production by having nothing else built between times.
+
+### For BOTH versions run the preparitory scripts:
+> .\PrepareRepository.ps1
+
+> .\build.ps1
+
+> .\run.ps1
+
+  - The run script will start a local client/server version on [local host 8224.](http://localhost:8224/)
+
+### For vCLIENT
+* You want to make that the client runs. To do this:
+  - Open sln/bmaclient/bmaclient.sln
+  - Run (ctrl-F5) bma.client in Release mode.
+  - The client is hosted on [localhost 33584](http://localhost:33584/)
+Navigate to deployment, make sure the version and directory are correct in the ps1 files (see image above) - the scripts automatically update the version in all the appropriate files.
+> deployment>.\PrepareClient.ps1
+> deployment>.\PrepareStandalone.ps1
+
+
+### For vSERVER
+* You want to make that the sserver runs. To do this:
+  - Open sln/BackendFunctions/BackendFunctions.sln, clean and rebuild.
+  - Run (ctrl-F5) BackendFunctions in Release mode, clean and rebuild.
+  - The server will run on 7071, you can check it is running with: [TestAPI](http://localhost:7071/api/ServerVersion)
+Navigate to deployment, make sure the version and directory are correct in the ps1 files (see image above) - the scripts automatically update the version in all the appropriate files.
+> deployment>.\PrepareServer.ps1
+ 
+</details>
+
+***
+
+<details>
+  <summary>Attach the msi file:</summary>
+
+ ---
+The msi file is the installer than can be downloaded from the web for a standalone installation.
 * Add the msi file to the candidate release. the msi file was build by the script PrepareStandalone.ps1 and can be found in the directory:
   - src/bma.client.installer/bma.install.msi
   - Check the timestamp is as you expect.
