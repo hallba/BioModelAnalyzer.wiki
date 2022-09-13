@@ -59,7 +59,7 @@ This is in the project sln/bmaclient and contains a complex set of projects. pri
 
 When trying to make code changes:
 * The css is generally in `bma.package/css/*.less` for example see this [banner change](https://github.com/hallba/BioModelAnalyzer/commit/4a62eeaf009c7d610603da3093e2f590d89e6856#diff-d1e71ec35ec544453f1d45a28d4fcf486ed49596208f5b17f804a1a3ad32c109)
-* Icons can often be be found in bma.client/images, for example see the change made to an "A" in this checkin: ["A" change](https://github.com/hallba/BioModelAnalyzer/commit/17be04ae9a9bc8fc66874503262003a5a4b703b5)
+* Icons can often be be found in `bma.client/images`, for example see the change made to an "A" in this checkin: ["A" change](https://github.com/hallba/BioModelAnalyzer/commit/17be04ae9a9bc8fc66874503262003a5a4b703b5)
 
 
 
