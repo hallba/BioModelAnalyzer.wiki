@@ -63,6 +63,7 @@ _Note that the regression tests won't work once the Backend has been created for
   - Open sln/bmaclient/bmaclient.sln
   - Run (ctrl-F5) bma.client in Release mode.
   - The client is hosted on [localhost 33584](http://localhost:33584/)
+
 Navigate to deployment, make sure the version and directory are correct in the ps1 files (see image above) - the scripts automatically update the version in all the appropriate files.
 > deployment>.\PrepareClient.ps1
 > deployment>.\PrepareStandalone.ps1
@@ -73,6 +74,7 @@ Navigate to deployment, make sure the version and directory are correct in the p
   - Open sln/BackendFunctions/BackendFunctions.sln, clean and rebuild.
   - Run (ctrl-F5) BackendFunctions in Release mode, clean and rebuild.
   - The server will run on 7071, you can check it is running with: [TestAPI](http://localhost:7071/api/ServerVersion)
+
 Navigate to deployment, make sure the version and directory are correct in the ps1 files (see image above) - the scripts automatically update the version in all the appropriate files.
 > deployment>.\PrepareServer.ps1
  
