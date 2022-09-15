@@ -137,9 +137,9 @@ The msi file is the installer than can be downloaded from the web for a standalo
 * The file should be changed to use "Web Deploy.pubxml" (it comes as Zip deploy by default).
 * Press the "Publish" button.
 * Once it says "successfully published, check this is correct with the function: [ServerVersion](https://bmafunctionscoretest.azurewebsites.net/api/ServerVersion)
-* This will overwrite a config file with the publically available file for standalone testing in the public github repo. The UCL credentials are in the private UCL repository:
+* _Optionally _make the staging version write to the logger - to be decided, if so, update the local.settings.json file with the UCL credentials from the private UCL repository:
 >BmaCredentials/BackendJson/local.setings.json
-* Copy over the contents of this file onto the local.settings.json file on the Azure server: Dashboard/bmafunctionscore/App Server Editor (preview) (press Go)
+* Copy over the contents of this file onto the local.settings.json file on the Azure server: Dashboard/bmafunctionscoretest/App Server Editor (preview) (press Go)
 
 ### Finally vCLIENT(which includes the standalone version).
 * Open BioModelAnalyzer/sln/bmaclient/bmaclient.sln
@@ -189,6 +189,10 @@ Very similar to the push to staging, but **!!! make sure you use the production 
 * The file should be changed to use "Web Deploy.pubxml" (it comes as Zip deploy by default).
 * Press the "Publish" button.
 * Once it says "successfully published, check this is correct with the function: [ServerVersion](https://bmafunctionscore.azurewebsites.net/api/ServerVersion)
+* Ensure it writes to the logger - update the local.settings.json file with the UCL credentials from the private UCL repository:
+>BmaCredentials/BackendJson/local.setings.json
+* Copy over the contents of this file onto the local.settings.json file on the Azure server: Dashboard/bmafunctionscore/App Server Editor (preview) (press Go)
+
 
 ### Finally the vCLIENT(which includes the standalone version).
 * Open BioModelAnalyzer/sln/bmaclient/bmaclient.sln
