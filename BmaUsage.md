@@ -15,7 +15,7 @@ This data can be browsed by downloading the application Microsoft Azure Storage 
   - paste it in, the name will propulate
   - now you can browse the activity in the explorer
 
-The connection string is stored in the private github repo "BmaCredentials" in the file BackendJson/local.settings.json
+The connection string is stored in the private github repo "BmaCredentials" in the file **BackendJson/local.settings.json**
 This needs to be created/copied into a release build in the BackendFunctions - more info on the [release instructions](https://github.com/hallba/BioModelAnalyzer/wiki/ReleaseProcedure#first-the-vserver)
 
 
