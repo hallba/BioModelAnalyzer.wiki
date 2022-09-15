@@ -9,10 +9,10 @@ This data can be browsed by downloading the application Microsoft Azure Storage 
 * go to Access keys on the menu
 * choose the Connection String of key 1 - copy it
 * in Storage Explorer, choose
-- - add an account
-- - storage account
-- - choose to connect with connection string
-- - paste it in, the name will propulate
-- - now you can browse the activity in the explorer
+ - add an account
+ - storage account
+ - choose to connect with connection string
+ - paste it in, the name will propulate
+ - now you can browse the activity in the explorer
 
 
