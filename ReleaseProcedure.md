@@ -70,7 +70,7 @@ Navigate to deployment, make sure the version and directory are correct in the p
 
 
 ### For vSERVER
-* You want to make that the sserver runs. To do this:
+* You want to make that the server runs. To do this:
   - Open sln/BackendFunctions/BackendFunctions.sln, clean and rebuild.
   - Run (ctrl-F5) BackendFunctions in Release mode, clean and rebuild.
   - The server will run on 7071, you can check it is running with: [TestAPI](http://localhost:7071/api/ServerVersion)
