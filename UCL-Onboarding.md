@@ -1,13 +1,13 @@
-# Development environment
+## Development environment
 
 A brief guide to the code structure and development environment for BMA.
 [BMA Development](https://github.com/hallba/BioModelAnalyzer/wiki/BmaDevelopment)
 
-# Release Procedure
+## Release Procedure
 Step-by-step guide to producing a BMA release: [Releasing](https://github.com/hallba/BioModelAnalyzer/wiki/ReleaseProcedure)
 
-# Linux build
+## Linux build
 Information on the multi-platform BMA console application: [LinuxBuild](https://github.com/hallba/BioModelAnalyzer/wiki/LinuxBuild)
 
-# Usage Information
+## Usage Information
 Information on usage of BMA : [Usage](https://github.com/hallba/BioModelAnalyzer/wiki/BmaUsage)
