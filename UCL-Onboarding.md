@@ -10,4 +10,4 @@ Step-by-step guide to producing a BMA release: [Releasing](https://github.com/ha
 Information on the multi-platform BMA console application: [LinuxBuild](https://github.com/hallba/BioModelAnalyzer/wiki/LinuxBuild)
 
 ## Usage Information
-Information on usage of BMA : [Usage](https://github.com/hallba/BioModelAnalyzer/wiki/BmaUsage)
+Information on storing usage information for BMA : [Usage](https://github.com/hallba/BioModelAnalyzer/wiki/BmaUsage)
