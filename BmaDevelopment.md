@@ -6,11 +6,11 @@ The BMA project is a .Net project written for Azure. It consists of Azure Functi
 
 It should be the case that .Net can be multi-platform, but many of the projects are tied to NetFramework which is windows only, so there is a bit of entanglement in the projects. Some projects have tried to remove framework, but then others require it. There can be problems.
 
-Additionally, and adding complexity, is the standalone version of BMA. This forces the client and server to be linked as the standalone versions builds them both into one. To accomplish this, many of the code files have multiple projects building them, outputting different dlls and exes to different places. This adds to the complexity as mentioned above due to some inconsistent frameworks.
+Adding complexity, is the standalone version of BMA. This forces the client and server to be linked as the standalone versions builds them both into one. To accomplish this, many of the code files have multiple projects building them, outputting different dlls and exes to different places. This adds to the complexity as mentioned above due to some inconsistent frameworks.
 
 Ideally, there would be no projects building out the same files, but an organised structure of multi-platform static libraries and dlls, with only those elements that currently **require** framework to use it at the final stage.
 
-The primary need for framework currently is the client as it uses a framework dependent http protocol. NetCore has replaced this with a cookie method - it could be reworked, but is is code work not just a #include change.
+The primary need for framework currently is the client as it uses a framework dependent http protocol. NetCore has replaced this with a cookie method - it could be reworked, but it is code work not just a #include change.
 
 The other tie to windows is via some of the third party dlls used - specifically cudd and attractors. These are in the BioCheckConsole project and both explicitly `#include <windows.h>` the implications of not doing so are to be investigated. The linux project does not use these libraries so the functionality from these is not available there at the moment.
 
