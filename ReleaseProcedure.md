@@ -57,6 +57,10 @@ _Note that the regression tests won't work once the Backend has been created for
 > .\run.ps1
 
   - The run script will start a local client/server version on [local host 8224.](http://localhost:8224/)
+  - if there are execution problems run this
+```
+Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass
+```
 
 ### For vCLIENT
 * You want to make that the client runs. To do this:
