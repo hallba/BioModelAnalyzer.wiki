@@ -69,8 +69,10 @@ Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass
   - The client is hosted on [localhost 33584](http://localhost:33584/)
 
 Navigate to deployment, make sure the version and directory are correct in the ps1 files (see image above) - the scripts automatically update the version in all the appropriate files.
+```
 > deployment>.\PrepareClient.ps1
 > deployment>.\PrepareStandalone.ps1
+```
 
 
 ### For vSERVER
