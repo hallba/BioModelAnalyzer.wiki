@@ -29,7 +29,7 @@ There are a set of powershell script to prepare the builds. One set are in the r
 
 `./PrepareRepository.ps1`
 
-`build.ps1`
+`./build.ps1`
 
 Then you can run the standalone version with:
 
