@@ -35,7 +35,10 @@ Then you can run the standalone version with:
 
 `./run.ps1`
 
+Check here if you have policy restriction errors: https://superuser.com/questions/106360/how-to-enable-execution-of-powershell-scripts
+
 The second set of scripts prepare the build for release. More info on this is in the [ReleaseDocs](https://github.com/hallba/BioModelAnalyzer/wiki/ReleaseProcedure)
+
 # Standalone version
 
 The standalone version hosts a client/server on [local host 8224](http://localhost:8224/). 
