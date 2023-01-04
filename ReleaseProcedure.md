@@ -141,7 +141,7 @@ If so then you need to make an additional change to the settings.
 For the project BioCheckAnalyzer_Standart
 Right-click "Manage Nuget settings"
 Go to Installed
-REMOVE Microsoft.Z3 leaving Microsoft.Z3.x*6 only (versions 4.11.2)
+REMOVE Microsoft.Z3 leaving Microsoft.Z3.x86 only (versions 4.11.2)
 Then build this in debug
 Then build this in release
 ...continue...
