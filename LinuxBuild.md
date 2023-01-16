@@ -25,6 +25,8 @@ BioCheckAnalyzerCommonMulti (C#)
 
 The build can be found in the directory: BioCheckConsoleMulti/BioCheckConsoleMulti/bin/Release/netcoreapp3.1/
 
+### Simple run
+
 When runnin on mac or linux there is no ".exe" and the application to be run is BioCheckConsoleMulti. After chmod +x to make it executable, and example call to it is:
 
 `./BioCheckConsoleMulti -model ToyModelUnstable.json -engine SCM`
