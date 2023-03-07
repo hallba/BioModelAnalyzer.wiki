@@ -14,7 +14,7 @@
 >BioModelAnalyzer/sln/bmaclient/bmaclient.sln
 
   -  Rebuild-all in debug x86
-  -  in the folder Tests, Right-click and select "Run Tests".
+  -  in the folder Tests, Right-click and select "Run Tests", or select Test from the main menu bar.
   -  The Tests must be run before the rest of the release is prepared as they are run on the debug build.
 
 
