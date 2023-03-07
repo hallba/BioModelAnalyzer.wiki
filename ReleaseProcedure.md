@@ -209,13 +209,15 @@ _Assuming all is well in acceptance testing, this same build will simply be push
   <summary>Acceptance testing #1: Staging:</summary>
 
  ---
-* The staging version can be found here: [BMA Staging](https://bmainterfacetest.azurewebsites.net/)
+* The staging version can be found here: [BMA Staging](https://bmainterface-tst.azurewebsites.net/)
 * Users emailed to inform about the release, with a request to feedback any problems within 1 week.
 
-- The standalone version should work and not have Z3 errors, in the bmaconsole app try the following:
-`biocheckconsole.exe -model C:\UCL\github\BmaIssues\47_Popup\ionchannelBug.json -engine FIXPOINT -log`
+* The standalone version should work and not have Z3 errors, in the bmaconsole app try the following:
+```
+biocheckconsole.exe -model C:\UCL\github\BmaIssues\47_Popup\ionchannelBug.json -engine FIXPOINT -log
+```
 Note you may need to give your c/program files permissions to write for the log creation
-- The client web app shold work and not give z3 errors, run ToyModelUnstable/Further Testing
+* The client web app shold work and not give z3 errors, run ToyModelUnstable/Further Testing
 
 
 </details>
