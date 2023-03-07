@@ -91,9 +91,12 @@ They work together - by default, the client web.config is set to
 
 It can be changed to test the staging or production servers if necessary with either of
 
-`<add key="BackEndUrl" value="https://bmafunctionscoretest.azurewebsites.net"/>`
-
+Production
 `<add key="BackEndUrl" value="https://bmafunctionscore.azurewebsites.net"/>`
+Staging
+`<add key="BackEndUrl" value="https://bmafunctionscore-tst.azurewebsites.net"/>`
+Free 32-bit
+`<add key="BackEndUrl" value="https://bmafreetest.azurewebsites.net/"/>`
  
 </details>
 
