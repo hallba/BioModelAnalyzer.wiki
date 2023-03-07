@@ -155,6 +155,15 @@ Then build this in release
 ```
 * Go to the Publish page -> Build/Publish BackendFunctions
 * Obtain the publish profile credentials either from Azure, or from the private UCL repository BmaCredentials. 
+The publish profiles are stored in the folder of the confidential BmaCredentials repo
+```
+PublishProfiles/
+             BackEnd/
+                  Production = bmafunctionscore.PublishSettings
+                  Staging = bmafunctionscore_tst.PublishSettings
+                  Free32Bit = bmafree_functions.PublishSettings
+```
+
 
 >BmaCredentials/PublishProfiles/bmafunctionscoretest.PublishSettings
 
@@ -177,10 +186,6 @@ PublishProfiles/
                   Production = bmainterface.PublishSettings
                   Staging = bmainterface(tst).PublishSettings
                   Free32Bit = bmafree_webapp.PublishSettings
-             BackEnd/
-                  Production = bmafunctionscore.PublishSettings
-                  Staging = bmafunctionscore_tst.PublishSettings
-                  Free32Bit = bmafree_functions.PublishSettings
 ```
 * The file should be changed to use "Web Deploy.pubxml" (I think this is the default for this one).
 * Press the "Publish" button.
