@@ -170,8 +170,18 @@ Then build this in release
 * Go to the Publish page -> Build/Publish bma.client
 * Obtain the publish profile credentials either from Azure, or from the private UCL repository BmaCredentials. 
 
->BmaCredentials/PublishProfiles/bmainterfacetest.PublishSettings
-
+The publish profiles are stored in the folder of the confidential BmaCredentials repo
+```
+PublishProfiles/
+             WebApp/
+                  Production = bmainterface.PublishSettings
+                  Staging = bmainterface(tst).PublishSettings
+                  Free32Bit = bmafree_webapp.PublishSettings
+             BackEnd/
+                  Production = bmafunctionscore.PublishSettings
+                  Staging = bmafunctionscore_tst.PublishSettings
+                  Free32Bit = bmafree_functions.PublishSettings
+```
 * The file should be changed to use "Web Deploy.pubxml" (I think this is the default for this one).
 * Press the "Publish" button.
 * It automatically opens the client web api: [Staging BMA](https://bmainterfacetest.azurewebsites.net/)
