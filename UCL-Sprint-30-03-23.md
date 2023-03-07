@@ -1,0 +1,9 @@
+Primary purpose is to create a parallel free tier in 32-bit architecture, and also in parallel to create an upscaled version with a 3 year prepayment.
+
+Additionally, bug fixes and some information updates for version 1.14.0001
+- Additional [free-tier version of BMA](https://bmafreeapp.azurewebsites.net/) added to run in parallel
+- Client can now check which server it is connected to from settings
+- Team members update
+- Publications update
+- Decimals not handled in formulae inputs, added message
+- Fixed popup bug caused by stability analysis error
