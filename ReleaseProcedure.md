@@ -151,6 +151,8 @@ Go to Installed
 REMOVE Microsoft.Z3 leaving Microsoft.Z3.x86 only (versions 4.11.2)
 Then build this in debug
 Then build this in release
+
+NOTE it is possible that yo need the x86 version anyway - test the z3.dll by running ToyModelUnbstable and then Further testing - a z3 popup will alert you to errors.
 ...continue...
 ```
 * Go to the Publish page -> Build/Publish BackendFunctions
