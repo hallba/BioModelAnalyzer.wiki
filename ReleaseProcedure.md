@@ -1,5 +1,7 @@
 # Releasing BMA to the Azure Website from UCL
 
+Using VisualStudio version 2019 ...
+
 <details>
   <summary>Prior to release:</span>.</summary>
 
