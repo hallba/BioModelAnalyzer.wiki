@@ -256,10 +256,15 @@ Very similar to the push to staging, but **!!! make sure you use the production 
 
 <details>
   <summary>Acceptance testing #2: Production:</summary>
+- The standalone version should work and not have Z3 errors, in the bmaconsole app try the following:
+`biocheckconsole.exe -model C:\UCL\github\BmaIssues\47_Popup\ionchannelBug.json -engine FIXPOINT -log`
+Note you may need to give your c/program files permissions to write for the log creation
+- The client web app shold work and not give z3 errors, run ToyModelUnstable/Further Testing
 
  ---
 **A sanity check to be performed for final acceptance testing**
 ##TODO## release confirmed by email?
+Run through the same tests as acceptance staging - note these are for the dev, there should be user accpetance too of their own.
 </details>
 
 ***
