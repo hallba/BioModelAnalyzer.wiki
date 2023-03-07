@@ -217,7 +217,7 @@ _Assuming all is well in acceptance testing, this same build will simply be push
 biocheckconsole.exe -model C:\UCL\github\BmaIssues\47_Popup\ionchannelBug.json -engine FIXPOINT -log
 ```
 Note you may need to give your c/program files permissions to write for the log creation
-* The client web app shold work and not give z3 errors, run ToyModelUnstable/Further Testing
+* The client web app should work and not give z3 errors, run ToyModelUnstable/Further Testing
 
 
 </details>
@@ -269,7 +269,7 @@ Very similar to the push to staging, but **!!! make sure you use the production 
 ---
 **A sanity check to be performed for final acceptance testing**
 - ##TODO## release confirmed by email?
-- Run through the same tests as acceptance staging - note these are for the dev, there should be user accpetance too of their own.
+- Run through the same tests as acceptance staging - note these are for the dev, there should be user's own acceptance too.
 </details>
 
 ***
