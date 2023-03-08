@@ -142,7 +142,9 @@ The msi file is the installer than can be downloaded from the web for a standalo
 **!!! Make sure you use the test versions of the publish profiles !!!**
 ### First vSERVER
 * Open BioModelAnalyzer/sln/BackendFunctions/BackendFunctions.sln
-### Is it a 32 bit version? (free). Or in fact, it is possible that all deplyed versions need this, although it will not run locally so you need to change between the 2.
+### Is it a 32 bit version? (free). 
+
+####Or in fact, it is possible that all deployed versions need this, although it will not run locally so you need to change between the 2.
 ```
 If so then you need to make an additional change to the settings.
 For the project BioCheckAnalyzer_Standart
