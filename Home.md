@@ -14,7 +14,7 @@ Some documentation on the development environment and release procedures at UCL.
 [UCL-Onboarding](https://github.com/hallba/BioModelAnalyzer/wiki/UCL-Onboarding)
 
 ### Team
-* Ben (@hallba)- management, science
+* Ben ([@hallba])- management, science
 * Rachel [@Rachel-Alcraft](https://github.com/Rachel-Alcraft)- front end development
 * Nicole- designer
 
