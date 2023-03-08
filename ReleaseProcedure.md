@@ -86,6 +86,8 @@ Navigate to deployment, make sure the version and directory are correct in the p
 Navigate to deployment, make sure the version and directory are correct in the ps1 files (see image above) - the scripts automatically update the version in all the appropriate files.
 > deployment>.\PrepareServer.ps1
 
+A note on the Function App services - there is a menu option CORS - when creating a Function App this needs to have the setting *. For all fwd hosts it says that javascript functins can be forwarded to it form anywhere.
+
 ### For vCLIENT and vSERVER
 They work together - by default, the client web.config is set to 
 
