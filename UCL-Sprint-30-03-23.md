@@ -7,3 +7,4 @@ Additionally, bug fixes and some information updates for version 1.14.0001
 - Publications update
 - Decimals not handled in formulae inputs, added message
 - Fixed popup bug caused by stability analysis error
+- Updated console z3 lib versions to 4.11.2 to be consistent with backend - see (versions)[versions]
