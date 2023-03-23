@@ -12,5 +12,8 @@ Information on the multi-platform BMA console application: [LinuxBuild](https://
 ## Usage Information
 Information on storing usage information for BMA : [Usage](https://github.com/hallba/BioModelAnalyzer/wiki/BmaUsage)
 
-## Versions
+## OneDrive Key
+Information on the onedrive key needs to be added
+
+## 3rd Party Versions
 Information on versions for BMA : [Versions](https://github.com/hallba/BioModelAnalyzer/wiki/Versions)
