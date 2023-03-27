@@ -9,9 +9,9 @@ A set of tutorials not yet formalized into user documentation
 # Servers
 | Type | Client | Server | Notes |
 | ----   | ---- | ---- | ---- |
-| Production | [http://biomodelanalyzer.azurewebsites.net](https://eur01.safelinks.protection.outlook.com/?url=http%3A%2F%2Fbiomodelanalyzer.azurewebsites.net%2F&data=05%7C01%7Cr.alcraft%40ucl.ac.uk%7C256cc593eae641277d2e08db2ec41c8a%7C1faf88fea9984c5b93c9210a11d9a5c2%7C0%7C0%7C638155192042237146%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C3000%7C%7C%7C&sdata=53aiFIQ%2Fz6Mqn2m%2F7sj3ADYRdndsfbv02qs0uBqabws%3D&reserved=0) | bmaserver.azurewebsites.net | biomodelanalyzer.com |
-| Staging | [http://biomodelanalyzer-st1.azurewebsites.net](https://eur01.safelinks.protection.outlook.com/?url=http%3A%2F%2Fbiomodelanalyzer-st1.azurewebsites.net%2F&data=05%7C01%7Cr.alcraft%40ucl.ac.uk%7C256cc593eae641277d2e08db2ec41c8a%7C1faf88fea9984c5b93c9210a11d9a5c2%7C0%7C0%7C638155192042237146%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C3000%7C%7C%7C&sdata=ZljxeKV4Kf9ISR2Uf9saZYJL0RDuqbDhhbxSsdDT3cc%3D&reserved=0) | bmaserver-st1.azurewebsites.net | reservation slot 1 |
-| Free version | [https://bmafreeapp.azurewebsites.net](https://eur01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fbmafreeapp.azurewebsites.net%2F&data=05%7C01%7Cr.alcraft%40ucl.ac.uk%7C256cc593eae641277d2e08db2ec41c8a%7C1faf88fea9984c5b93c9210a11d9a5c2%7C0%7C0%7C638155192042237146%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C3000%7C%7C%7C&sdata=o9PdodZp0C%2FlaOyxZDkDdju8AvG9rCmgS%2Be5qIO0CL4%3D&reserved=0) | https://bmafreetest.azurewebsites.net| 32 bit free version |
+| Production | http://biomodelanalyzer.azurewebsites.net | https://bmaserver.azurewebsites.net | biomodelanalyzer.com |
+| Staging | http://biomodelanalyzer-st1.azurewebsites.net | https://bmaserver-st1.azurewebsites.net | reservation slot 1 |
+| Free version | https://bmafreeapp.azurewebsites.net | https://bmafreetest.azurewebsites.net| 32 bit free version |
 
 # UCL Development 
 
