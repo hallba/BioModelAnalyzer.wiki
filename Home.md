@@ -1,11 +1,5 @@
 Welcome to the BioModelAnalyzer wiki!
 
-# Miscellaneous User tutorials
-
-A set of tutorials not yet formalized into user documentation
-
-[Tutorials](https://github.com/hallba/BioModelAnalyzer/wiki/Tutorials)
-
 # Servers
 | Type | Client | Server | Notes |
 | ----   | ---- | ---- | ---- |
@@ -19,6 +13,13 @@ A set of tutorials not yet formalized into user documentation
 Some documentation on the development environment and release procedures at UCL.
 
 [UCL-Onboarding](https://github.com/hallba/BioModelAnalyzer/wiki/UCL-Onboarding)
+
+# User tutorials
+
+A set of tutorials not yet formalized into user documentation
+
+[Tutorials](https://github.com/hallba/BioModelAnalyzer/wiki/Tutorials)
+
 
 ### Team
 * Ben [@hallba](https://github.com/hallba)- management, science
