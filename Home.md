@@ -9,7 +9,7 @@ A set of tutorials not yet formalized into user documentation
 # Servers
 | Type | Client | Server | Notes |
 | ----   | ---- | ---- | ---- |
-| Production | http://biomodelanalyzer.azurewebsites.net | https://bmaserver.azurewebsites.net | biomodelanalyzer.com |
+| Production | http://biomodelanalyzer.azurewebsites.net | https://bmaserver.azurewebsites.net | from https://biomodelanalyzer.org |
 | Staging | http://biomodelanalyzer-st1.azurewebsites.net | https://bmaserver-st1.azurewebsites.net | reservation slot 1 |
 | Free version | https://bmafreeapp.azurewebsites.net | https://bmafreetest.azurewebsites.net| 32 bit free version |
 
