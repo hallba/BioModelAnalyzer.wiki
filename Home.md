@@ -21,12 +21,12 @@ A set of tutorials not yet formalized into user documentation
 [Tutorials](https://github.com/hallba/BioModelAnalyzer/wiki/Tutorials)
 
 
-### Team
+# Team
 * Ben [@hallba](https://github.com/hallba)- management, science
 * Rachel [@Rachel-Alcraft](https://github.com/Rachel-Alcraft)- front end development
 * Nicole- designer
 
-### UCL Development sprints
+# UCL Development sprints
 [UCL sprint 30-03-22](https://github.com/hallba/BioModelAnalyzer/wiki/UCL-Sprint-30-03-23)
 
 [UCL sprint 28-11-22](https://github.com/hallba/BioModelAnalyzer/wiki/UCL-Sprint-28-11-22)
