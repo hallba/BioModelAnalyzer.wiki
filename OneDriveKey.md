@@ -5,7 +5,7 @@
 - The OneDrive key is added to the client web.config after release and enables the users to save and load models from their OneDrive
 
 - The keys for the onedrive are stored in the private repo BmaCredentials.
-```  
+```
 <appSettings>
     <!-- ################# NEW RESERVATION PRODUCTION WEBSITE #################### -->
 	<!--Live app ID goes here. Get it from the onedrive reg site-->        
