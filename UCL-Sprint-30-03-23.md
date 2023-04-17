@@ -2,6 +2,7 @@ Primary purpose is to create a parallel free tier in 32-bit architecture, and al
 
 Additionally, bug fixes and some information updates for version 1.14.0001
 - Additional [free-tier version of BMA](https://bmafreeapp.azurewebsites.net/) added to run in parallel
+- Server changed to pre-pay, and new server created as old one couldn;t be upgraded to V3added to run in parallel
 - Client can now check which server it is connected to from settings
 - Team members update
 - Publications update
