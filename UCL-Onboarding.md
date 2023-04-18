@@ -17,3 +17,6 @@ Information on the onedrive key : [OneDriveKey](https://github.com/hallba/BioMod
 
 ## 3rd Party Versions
 Information on versions for BMA : [Versions](https://github.com/hallba/BioModelAnalyzer/wiki/Versions)
+
+## URL redirection
+Using godaddy to redirect biomodelanalyzer.org : [Godaddy](https://github.com/hallba/BioModelAnalyzer/wiki/GoDaddy)
