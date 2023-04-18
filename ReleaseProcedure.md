@@ -1,8 +1,8 @@
 # Releasing BMA to the Azure Website from UCL
 
-Using VisualStudio version 2019 ...
+### An extra note on 32bit vs 64 bit versions: [32_64](https://github.com/hallba/BioModelAnalyzer/wiki/32_64)
 
-An extra note on 32bit vs 64 bit versions: [32_64]()
+Using VisualStudio version 2019 ...
 
 <details>
   <summary>Prior to release:</span>.</summary>
