@@ -5,6 +5,7 @@ A brief guide to the code structure and development environment for BMA.
 
 ## Release Procedure
 Step-by-step guide to producing a BMA release: [Releasing](https://github.com/hallba/BioModelAnalyzer/wiki/ReleaseProcedure)
+An extra note on 32-bit vs 64-bit versions: [32_64](https://github.com/hallba/BioModelAnalyzer/wiki/32_64)
 
 ## Linux build
 Information on the multi-platform BMA console application: [LinuxBuild](https://github.com/hallba/BioModelAnalyzer/wiki/LinuxBuild)
