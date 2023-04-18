@@ -2,6 +2,8 @@
 
 Using VisualStudio version 2019 ...
 
+An extra note on 32bit vs 64 bit versions: [32_64]()
+
 <details>
   <summary>Prior to release:</span>.</summary>
 
